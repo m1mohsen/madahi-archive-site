@@ -1,0 +1,7 @@
+# فایل‌های دودویی: git تلاش نکند متنشان را نشان دهد
+*.m4a binary
+*.mp3 binary
+*.jpg binary
+*.png binary
+*.ico binary
+*.woff2 binary
